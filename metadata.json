@@ -1,0 +1,6 @@
+{
+  "name": "Vantage Tax & Advisory",
+  "description": "Taxation, accounting, and strategic financial advisory services for individuals and growing businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
